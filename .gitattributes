@@ -1,0 +1,16 @@
+# Ensure proper text encoding
+*.py text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+
+# Set default behavior for text files
+* text=auto
+
+# Make sure shell scripts are executable
+*.sh eol=lf

@@ -1,0 +1,21 @@
+{
+  "name": "ai-algorithm-reporter",
+  "version": "1.0.0",
+  "description": "基于开源LLM的AI算法每日报告生成系统",
+  "author": "AI Teacher",
+  "license": "MIT",
+  "python_requires": ">=3.8",
+  "dependencies": {
+    "core": [
+      "openai>=1.0.0",
+      "requests>=2.31.0",
+      "python-dotenv>=1.0.0"
+    ],
+    "scheduler": [
+      "apscheduler>=3.10.0"
+    ],
+    "email": [
+      "aios>=3.1.0"
+    ]
+  }
+}
